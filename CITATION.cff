@@ -4,9 +4,10 @@ title: OncoVar - prespecified operating points for missense variant triage
 abstract: A fifteen-feature logistic model with two prespecified operating points for triaging missense variants in hereditary cancer genes, together with the archived per-variant predictions used in the accompanying manuscript.
 type: software
 version: 8.4
-date-released: 2026-12-14
+date-released: 2026-12-15
 license: MIT
 repository-code: https://github.com/Anastasya521/OncoVar
+doi: 10.5281/zenodo.25203725
 keywords:
   - variant interpretation
   - hereditary cancer

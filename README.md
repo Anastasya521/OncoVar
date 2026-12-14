@@ -4,6 +4,8 @@ Prespecified operating points for annotation-light triage of missense variants i
 
 OncoVar is a fifteen-feature logistic model that scores missense variants from public annotations only. It is paired with two **prespecified operating points** (95% and 98% precision targets). A variant at or above an operating point is escalated for review; a variant below it stays a variant of uncertain significance. The hard stop is part of the method, not an implementation detail.
 
+Archived release: v8.4, DOI [10.5281/zenodo.25203725](https://doi.org/10.5281/zenodo.25203725).
+
 This repository contains the frozen model, the scoring utilities, the archived per-variant predictions and the scripts that regenerate every operating characteristic reported in the manuscript.
 
 ## What is reproducible here
@@ -106,7 +108,7 @@ docs/               annotation definitions and data provenance
 
 ## Citation
 
-If you use this code or the operating points, cite the manuscript (see `CITATION.cff`).
+If you use this code or the operating points, cite the manuscript and the archived release (DOI [10.5281/zenodo.25203725](https://doi.org/10.5281/zenodo.25203725)). Metadata are in `CITATION.cff`.
 
 ## License
 
