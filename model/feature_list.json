@@ -1,0 +1,32 @@
+{
+  "n_features": 15,
+  "base_features": [
+    "alpha",
+    "cadd",
+    "log_af",
+    "af_missing",
+    "gnomad_absent",
+    "hom_count",
+    "protein_pos_frac",
+    "role_both",
+    "role_tsg",
+    "role_oncogene"
+  ],
+  "features": [
+    "alpha",
+    "cadd",
+    "log_af",
+    "af_missing",
+    "gnomad_absent",
+    "hom_count",
+    "protein_pos_frac",
+    "role_both",
+    "role_tsg",
+    "role_oncogene",
+    "alpha_missing",
+    "cadd_missing",
+    "log_af_missing",
+    "hom_count_missing",
+    "protein_pos_frac_missing"
+  ]
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this toolkit or the operating points, please cite the manuscript.
+title: OncoVar - prespecified operating points for missense variant triage
+abstract: A fifteen-feature logistic model with two prespecified operating points for triaging missense variants in hereditary cancer genes, together with the archived per-variant predictions used in the accompanying manuscript.
+type: software
+version: 8.4
+date-released: 2026-12-14
+license: MIT
+repository-code: https://github.com/Anastasya521/OncoVar
+keywords:
+  - variant interpretation
+  - hereditary cancer
+  - missense variants
+  - operating point
+  - clinical bioinformatics
+authors:
+  - family-names: Liu
+    given-names: Ziqi
+  - family-names: Zhang
+    given-names: Zilian
+  - family-names: Dong
+    given-names: Sijun
+    email: sjdong@hbu.edu.cn

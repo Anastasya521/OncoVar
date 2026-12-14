@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+results/scored_*.csv
+.DS_Store
+Thumbs.db

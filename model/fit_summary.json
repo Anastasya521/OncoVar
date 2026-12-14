@@ -1,0 +1,10 @@
+{
+  "development_rows": 531,
+  "development_positives": 343,
+  "n_features": 15,
+  "operating_points": {
+    "95": 0.7366637733849345,
+    "98": 0.9397659967344825
+  },
+  "model_file": "oncovar_frozen.joblib"
+}
